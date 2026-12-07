@@ -6,3 +6,6 @@ where ct.continent='Africa';
 // on
 
 // city c -> alias for city
+
+
+
